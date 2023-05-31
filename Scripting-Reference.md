@@ -20,7 +20,7 @@ Creates a new textbox menu. The text box menu is a combination of a [textbox](#p
 Example from the intro:
 ```c
 // Create a textbox menu
-scrTextBoxMenu();
+pushTextboxMenu();
 
 // Set its next function (the function that checks the user's choice)
 setNextFunc(checkIntroConfirmName);
