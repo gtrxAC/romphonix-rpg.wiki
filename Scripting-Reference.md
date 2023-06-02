@@ -2,7 +2,7 @@
 ### `pushTextbox(const char *line1, const char *line2)`
 Creates a new textbox which can have one or two lines (if one line, use an empty string `""` as the second line).
 
-The textbox can be dismissed at any point by pressing the confirm key (referred to as the A key, bound to L or Enter). When dismissed, the menu is popped and the next function is run.
+The textbox can be dismissed at any point by pressing the confirm key (referred to as the A key, bound to L or Enter). When dismissed, the menu is popped and the [next function](#setnextfuncfunctionname) is run.
 
 ### `pushMenu(CloseBehavior cb)`
 Creates a new menu and pushes it to the top of the menu stack. By default this menu acts as a basic selection menu, shown on the top left of the screen, where the user can scroll up and down and select their desired option.
