@@ -40,7 +40,7 @@ Adds a menu choice/option.
 ### `setUpdateFunc(functionName)`
 Sets a custom update function for the current (top) menu. The update function generally handles player input (such as pressing the A or B button). The update function is run every frame before drawing the menu.
 
-The `functionName` doesn't need to be declared anywhere, the function just has to be somewhere in your code, it can even be in another file.
+The `functionName` doesn't need to be declared anywhere (like in a header), the function just has to be somewhere in your code, it can even be in another file.
 
 ### `setDrawFunc(functionName)`
 Sets a custom draw function for the current menu. Draw functions define a custom appearance for the menu, and are run every frame.
